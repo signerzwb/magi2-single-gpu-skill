@@ -1,0 +1,6 @@
+interface:
+  display_name: "MAGI-2 单卡实验室"
+  short_description: "检查硬盘与显卡，隔离部署正式版 INT4，准备文生与参考图工作流"
+  default_prompt: "用 $magi2-single-gpu 先只读检查我的机器能否运行 MAGI-2 正式版，列出缺失权重、下载量与可用空间。"
+policy:
+  allow_implicit_invocation: false
